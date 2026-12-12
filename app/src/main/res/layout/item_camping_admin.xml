@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <!-- Contenu principal -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Image du camping -->
+        <ImageView
+            android:id="@+id/camping_image"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:contentDescription="Image du camping"
+            android:scaleType="centerCrop"
+            android:src="@drawable/camping" />
+
+        <!-- Nom du camping -->
+        <TextView
+            android:id="@+id/camping_name"
+            android:text="Camping Example"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:layout_marginTop="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Prix du camping -->
+        <TextView
+            android:id="@+id/camping_price"
+            android:text="Prix: 50 DT"
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:layout_marginTop="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Boutons Modifier / Supprimer -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="16dp">
+
+            <Button
+                android:id="@+id/edit_button"
+                android:text="Modifier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/delete_button"
+                android:text="Supprimer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

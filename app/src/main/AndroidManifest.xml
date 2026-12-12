@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.ecocamp">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logo"
+        android:label="EcoCamp"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EcoCamp">
+
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.ecocamp.AdminReservationsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.ecocamp.MapActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.ecocamp.ReservationFormActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.ecocamp.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.ecocamp.BookingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.ecocamp.DashboardAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.ecocamp.AdminManageActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.ecocamp.AddEditCampingActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.ecocamp.ManageVideosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.ecocamp.RegisterActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.example.ecocamp.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.example.ecocamp.DashboardActivity"
+            android:exported="true" />
+
+        <activity
+            android:name=".FaceScanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.ecocamp.ViewCampingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.ecocamp.AssistantActivity"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

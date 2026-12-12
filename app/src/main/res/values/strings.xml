@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EcoCamp</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="booking_title">Booking</string>
+    <string name="map_title">Map</string>
+    <string name="profile_title">Profile</string>
+</resources>
